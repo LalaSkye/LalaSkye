@@ -64,6 +64,18 @@ This example uses one in-memory record and one tested write path. The `start-her
 
 [inspection-surface](https://lalaskye.github.io/inspection-surface/) — routing index only. Not a fourth inspection object. PATHS_RESOLVE is not a successful test replay.
 
+## Independent research
+
+**Governance Without Inheritance (GWI) v1.0** — Sandra Škrinjar, 2 December 2026.
+
+When an AI system takes its next step, what evidence and authority can it still rely on? Sandra’s paper and Python reference implementation explore that question across learning, execution and correction.
+
+[Read the paper and download the reproduction package on Zenodo](https://doi.org/10.5281/zenodo.24759868) · [Explore Sandra’s papers on The Golden Thread](https://goldenthreadresearch.com/sandra-research/#sandra-papers)
+
+Sandra is the sole author of GWI. It draws on the transition framework from *Governed Handoffs from Trace to Consequence*, which Sandra and I co-authored.
+
+GWI sits outside the three inspection objects on this profile. The evidence for each work applies to its own claims.
+
 ## Documented downstream reuse
 
 CAGE credits adaptation of the NoDirectBind TLA+ safety invariant and BFS state-space enumerator from [LalaSkye/no-direct-bind](https://github.com/LalaSkye/no-direct-bind).
