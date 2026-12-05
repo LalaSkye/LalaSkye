@@ -72,7 +72,9 @@ When an AI system takes its next step, what evidence and authority can it still 
 
 [Read the paper and download the reproduction package on Zenodo](https://doi.org/10.5281/zenodo.24759868) · [Explore Sandra’s papers on The Golden Thread](https://goldenthreadresearch.com/sandra-research/#sandra-papers)
 
-Sandra is the sole author of GWI. It draws on the transition framework from *Governed Handoffs from Trace to Consequence*, which Sandra and I co-authored.
+Sandra is the sole author of GWI. It draws on the transition framework from [*Governed Handoffs from Trace to Consequence*](https://doi.org/10.5281/zenodo.22854076), which Sandra and I co-authored.
+
+For reuse terms, see the Rights section of the [GWI Zenodo record](https://doi.org/10.5281/zenodo.24759868).
 
 GWI sits outside the three inspection objects on this profile. The evidence for each work applies to its own claims.
 
