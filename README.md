@@ -1,21 +1,36 @@
-# Ricky Jones
-**AlvianTech**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LalaSkye/LalaSkye/main/assets/alviantech-steel-and-silk-wordmark.png" alt="AlvianTech" width="480" />
+</p>
 
-I build and test software that checks permission just before an AI system acts.
+<p align="center"><strong>Authority before action</strong> · Engineered in Britain</p>
 
-<img src="https://raw.githubusercontent.com/LalaSkye/LalaSkye/main/assets/alviantech-steel-and-silk-wordmark.png" alt="" width="180" />
+# Where does the system physically stop?
+
+I’m Ricky Jones. I build and test software that checks permission just before an AI system acts.
 
 The objects named below are reference demonstrations, not production enforcement.
 
-**Start with Commit Gate Core.** It checks whether a decision authorises these exact bytes and returns authorisation or refusal without applying the payload.
+## Compare an authorised and refused write
 
-[Inspect the tested preview](https://github.com/LalaSkye/commit-gate-core/tree/610d155232fbc3f590ed40656e48403ef4d20dcf) · [Run the two checks](https://github.com/LalaSkye/commit-gate-core/blob/9a118ff97fbf68bcd154550c8c5d0fd27b7f0b47/REPRODUCE.md)
+- **01 — What can it do?** Change a record from version 1 to version 2.
+- **02 — Is it permitted?** Check the decision record (a record of the permission decision).
+- **03 — What stops it?** Refuse the write if the required decision record is missing.
+- **04 — How do we know?** The test reads the same record before and after each attempt and counts the writes.
 
-GitHub’s **Latest** release, `v0.1.1`, is the earlier callback-capable version.
+| Decision | Record version | Writes |
+| --- | --- | ---: |
+| [Valid decision](https://github.com/LalaSkye/start-here/blob/2b1723b96ac2d73c28d112e17b1c07ed9caa6b91/tests/test_core/test_measured_mutation.py#L91) | 1 → 2 | 1 |
+| [Missing decision](https://github.com/LalaSkye/start-here/blob/2b1723b96ac2d73c28d112e17b1c07ed9caa6b91/tests/test_core/test_measured_mutation.py#L124) | 1 → 1 | 0 |
 
-> **Where does the system physically stop?**
+*Scope:* One in-memory record, one tested write path in `start-here`. Evidence does not transfer between objects.
 
-Public GitHub is an inspection surface. Evidence does not transfer between objects.
+## [Start with Commit Gate Core](https://github.com/LalaSkye/commit-gate-core/tree/610d155232fbc3f590ed40656e48403ef4d20dcf)
+
+A separate reference kernel: it checks whether a decision authorises one exact piece of data, and returns authorisation or refusal without applying that data. [Run the two checks](https://github.com/LalaSkye/commit-gate-core/blob/9a118ff97fbf68bcd154550c8c5d0fd27b7f0b47/REPRODUCE.md).
+
+**Version note:** GitHub's Latest release, `v0.1.1`, is the earlier callback-capable version. The linked tested preview is authorise-only.
+
+---
 
 ### Public inspection and commissioned work
 
@@ -59,6 +74,20 @@ This example uses one in-memory record and one tested write path. The `start-her
 - **Missing decision record:** The record stayed at version 1. The write function was called zero times.
 
 [Inspect the authorised test](https://github.com/LalaSkye/start-here/blob/2b1723b96ac2d73c28d112e17b1c07ed9caa6b91/tests/test_core/test_measured_mutation.py#L91) · [Inspect the missing-decision-record test](https://github.com/LalaSkye/start-here/blob/2b1723b96ac2d73c28d112e17b1c07ed9caa6b91/tests/test_core/test_measured_mutation.py#L124)
+
+## Learning with technology
+
+Whether you're a parent, student or engineer, start with three questions:
+
+- What can technology do?
+- What should it be allowed to do?
+- How can we check what it actually did?
+
+Try these questions together before using a new AI tool or building something yourself.
+
+> **Auntie Trinity’s workshop tip**
+>
+> Thinking of building something with AI? Before deciding what it can do, decide what it must never do without permission.
 
 ## Secondary index
 
