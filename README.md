@@ -30,6 +30,16 @@ A separate reference kernel: it checks whether a decision authorises one exact p
 
 **Version note:** GitHub's Latest release, `v0.1.1`, is the earlier callback-capable version. The linked tested preview is authorise-only.
 
+## Learn, test and investigate
+
+Three small, runnable examples of what can go wrong when software acts, and what stops it.
+
+- **Learn: [Auntie Trinity’s Workbench](https://github.com/LalaSkye/auntie-trinitys-workbench).** What happens when a system retries an action that already succeeded? A short teaching exercise.
+- **Test: [The £25 Refund Test](https://github.com/LalaSkye/refund-commit-evidence).** Permission is withdrawn, but the receiver cannot establish whether it still stands. The receiver holds, and no refund is recorded. Synthetic data, no real payments.
+- **Investigate: [Authority at Consequence](https://github.com/LalaSkye/authority-at-consequence).** Why passing tests doesn’t always mean a system is safe. Two of its four passing tests deliberately demonstrate safety violations.
+
+*Scope:* These are separate research and educational demonstrations, outside the three public inspection objects below. Each has its own evidence, limits and reuse terms.
+
 ---
 
 ### Public inspection and commissioned work
