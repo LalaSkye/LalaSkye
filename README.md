@@ -2,29 +2,29 @@
 
 # Authority before action
 
-Welcome to the Engine Room. I’m Ricky Jones, founder of AlvianTech. I build and test software that checks whether an AI system still has permission to act.
+## What happens when the evidence expires?
 
-## What happens when permission expires?
-
-A policy was approved on Monday. The evidence supporting it expired on Friday. The system is about to act.
+A policy was approved on Monday. By Friday, the evidence supporting it had expired. The system is about to act.
 
 **Would you proceed, pause or refuse?**
 
-**[Case 24 and its evidence →](engine-room/case-24.md)**
+**[See what happened in Case 24 →](engine-room/case-24.md)**
 
 ## Explore the collection
 
-[The £25 Refund Test](https://github.com/LalaSkye/refund-commit-evidence)
+I’m Ricky Jones, founder of AlvianTech. I build and test software that checks whether an AI system still has permission to act.
 
-A refund is approved, then the approval is withdrawn. What will the ledger show if the news arrives late? This experiment uses synthetic data and moves no money.
+**[The £25 Refund Test](https://github.com/LalaSkye/refund-commit-evidence)**
 
-[Commit Gate Core](https://github.com/LalaSkye/commit-gate-core/tree/610d155232fbc3f590ed40656e48403ef4d20dcf)
+What happens when approval is withdrawn before payment? This experiment uses synthetic data. No money moves.
 
-For a technical inspection, begin here. The kernel checks whether a decision covers the exact data presented to it. Applying that data is a separate operation.
+**[Commit Gate Core](https://github.com/LalaSkye/commit-gate-core/tree/610d155232fbc3f590ed40656e48403ef4d20dcf)**
 
-[Auntie Trinity’s Workbench](https://github.com/LalaSkye/auntie-trinitys-workbench)
+Does the approval cover the exact action proposed? The software checks the data presented to it. It does not carry out the action.
 
-A transaction succeeds. The reply goes missing. Try the exercise and discover the cost of a second attempt.
+**[Auntie Trinity’s Workbench](https://github.com/LalaSkye/auntie-trinitys-workbench)**
+
+A transaction succeeds. The reply disappears. Would you try again? Explore the consequences of a second attempt in a simulation.
 
 ## Research and engineering
 
@@ -36,9 +36,11 @@ Each experiment has its own evidence and limits. A finding in one laboratory tel
 
 ## Enquiries and commissions
 
-A well-founded objection is always welcome. If your findings differ from ours, I’d be interested to hear what you observed.
+Independent scrutiny is welcome. If your results differ from ours, I’d be interested to hear what you observed.
 
-[Discuss a finding or commission a review](engine-room/contact.md).
+You can commission an independent engineering review or a bespoke test.
+
+**[Discuss a finding or commission a review →](engine-room/contact.md)**
 
 **AlvianTech · OS-TRILOGY LTD**  
 *Engineered in Britain.*
