@@ -1,41 +1,44 @@
-![AlvianTech · The Engine Room · Engineered in Britain](engine-room/banner110.png)
+<p align="center"><img src="engine-room/design/banner110.png" width="520" alt="AlvianTech · The Engine Room · Engineered in Britain"></p>
 
-# Does the system still have permission to act?
+# Authority before action
 
-A policy was approved on Monday. On Friday, just before the system acts, the evidence supporting that approval expires.
+Welcome to the Engine Room. I’m Ricky Jones, founder of AlvianTech. I build and test software that checks whether an AI system still has permission to act.
 
-## The Admission Lab
+## What happens when permission expires?
 
-In Case 24, the clock moves one microsecond past the deadline for checking the decision again. What would you expect the engine to do?
+Imagine a policy approved on Monday. On Friday, just before the system acts, the evidence supporting that approval expires.
 
-**Proceed, pause or refuse?**
+In the Admission Lab we move the clock one microsecond beyond the deadline for checking again. **Would you proceed, pause or refuse?**
 
-### [01 · Follow Case 24](https://github.com/LalaSkye/obligation-bound-policy-admission-lab/blob/0ac95d3439cf4ef79d2dc6873680c4be93cd0850/src/obpa_lab/scenarios.py#L158-L162)
+**[Follow Case 24 →](engine-room/case-24.md)**
 
-[02 · How to run the experiment](https://github.com/LalaSkye/obligation-bound-policy-admission-lab/blob/0ac95d3439cf4ef79d2dc6873680c4be93cd0850/README.md#run)
+## Explore the collection
 
-[03 · Examine the recorded result](https://github.com/LalaSkye/obligation-bound-policy-admission-lab/blob/0ac95d3439cf4ef79d2dc6873680c4be93cd0850/artifacts/test-run-v0.6.json#L349-L363)
+[The £25 Refund Test](https://github.com/LalaSkye/refund-commit-evidence)
 
-> This experiment uses one local engine with room for one active policy. Its findings apply only to the conditions tested.
+A refund is approved, then the approval is withdrawn. What will the ledger show if the news arrives late? This experiment uses synthetic data and moves no money.
 
-All three links refer to the historical **v0.6** revision. The instructions run the full suite. [View the Case 24 register entry](https://github.com/LalaSkye/obligation-bound-policy-admission-lab/blob/0ac95d3439cf4ef79d2dc6873680c4be93cd0850/spec/attack-register.json#L29).
+[Commit Gate Core](https://github.com/LalaSkye/commit-gate-core/tree/610d155232fbc3f590ed40656e48403ef4d20dcf)
+
+For a technical inspection, begin here. The kernel checks whether a decision covers the exact data presented to it. Applying that data is a separate operation.
+
+[Auntie Trinity’s Workbench](https://github.com/LalaSkye/auntie-trinitys-workbench)
+
+A transaction succeeds. The reply goes missing. Try the exercise and discover the cost of a second attempt.
+
+## Research and engineering
+
+[Compare an authorised write with a refused one](engine-room/engineering.md)
+
+[Research, authorship and documented reuse](engine-room/research.md)
+
+Each experiment has its own evidence and limits. A finding in one laboratory tells us only what happened under the conditions tested there.
 
 ## An invitation to question the work
 
-If your result differs, please tell us which revision you used, what you expected and what you observed.
+If your results differ, I’d be glad to hear what you expected and what you observed.
 
----
+[Discuss a finding or commission a review](engine-room/contact.md).
 
-## Engine Room v0.2 · Mobile previews
-
-[**A · Original, 154 px**](engine-room/mobile-154.png) · [**B · Compact, 110 px**](engine-room/mobile-110.png)
-
-Both studies use a 390 px page. The compact banner brings the first link 44 px higher.
-
-![Original and compact mobile designs side by side](engine-room/Engine-Room-v0.2-Comparison.png)
-
-[View House Style v0.1](engine-room/House-Style-v0.1.png)
-
-[Interactive comparison · HTML source](engine-room/Engine-Room-v0.2.html) — download and open in a browser to switch between layouts. The images and links above work without the HTML.
-
-*AlvianTech · Engineered in Britain.*
+**AlvianTech · OS-TRILOGY LTD**  
+*Engineered in Britain.*
