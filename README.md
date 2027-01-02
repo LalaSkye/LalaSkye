@@ -6,11 +6,11 @@ Welcome to the Engine Room. I’m Ricky Jones, founder of AlvianTech. I build an
 
 ## What happens when permission expires?
 
-Imagine a policy approved on Monday. On Friday, just before the system acts, the evidence supporting that approval expires.
+A policy was approved on Monday. The evidence supporting it expired on Friday. The system is about to act.
 
-In the Admission Lab we move the clock one microsecond beyond the deadline for checking again. **Would you proceed, pause or refuse?**
+**Would you proceed, pause or refuse?**
 
-**[Follow Case 24 →](engine-room/case-24.md)**
+**[Case 24 and its evidence →](engine-room/case-24.md)**
 
 ## Explore the collection
 
@@ -34,9 +34,9 @@ A transaction succeeds. The reply goes missing. Try the exercise and discover th
 
 Each experiment has its own evidence and limits. A finding in one laboratory tells us only what happened under the conditions tested there.
 
-## An invitation to question the work
+## Enquiries and commissions
 
-If your results differ, I’d be glad to hear what you expected and what you observed.
+A well-founded objection is always welcome. If your findings differ from ours, I’d be interested to hear what you observed.
 
 [Discuss a finding or commission a review](engine-room/contact.md).
 
